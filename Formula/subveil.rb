@@ -5,20 +5,20 @@
 class Subveil < Formula
   desc "Database subsetting and deterministic PII masking"
   homepage "https://subveil.dev"
-  version "0.4.2"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/subveilhq/releases/releases/download/v0.4.2/subveil_0.4.2_darwin_amd64.tar.gz"
-      sha256 "81858bc35f5332c787acc56c6a696746ade7c3d54d453b95eff84a938c953dcc"
+      url "https://github.com/subveilhq/releases/releases/download/v0.5.0/subveil_0.5.0_darwin_amd64.tar.gz"
+      sha256 "2877491a6724da0b11e38900723004586e99c38057119200472e448e68c424d2"
 
       define_method(:install) do
         bin.install "subveil"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/subveilhq/releases/releases/download/v0.4.2/subveil_0.4.2_darwin_arm64.tar.gz"
-      sha256 "b896e58e29f13478d943a9c5055ad84114141bca4bf3f91c21961eb89a98e855"
+      url "https://github.com/subveilhq/releases/releases/download/v0.5.0/subveil_0.5.0_darwin_arm64.tar.gz"
+      sha256 "6380ec3a846d32a95dae99b8ce7f3e6be43d6d67f2546949b3e892c2e1094f22"
 
       define_method(:install) do
         bin.install "subveil"
@@ -28,15 +28,15 @@ class Subveil < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/subveilhq/releases/releases/download/v0.4.2/subveil_0.4.2_linux_amd64.tar.gz"
-      sha256 "f76baac5d5821f59584e8d94312465db6fbd9a6f2977925e72d86dfa161210bf"
+      url "https://github.com/subveilhq/releases/releases/download/v0.5.0/subveil_0.5.0_linux_amd64.tar.gz"
+      sha256 "4415ee15d246e6ae49d79d42b7b98256763c31fedda491eafb18700f3e09b068"
       define_method(:install) do
         bin.install "subveil"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/subveilhq/releases/releases/download/v0.4.2/subveil_0.4.2_linux_arm64.tar.gz"
-      sha256 "2aa68983b46c06e64592d0ed93b04ba3669e8550a8784ae4c29822d19db3ecb2"
+      url "https://github.com/subveilhq/releases/releases/download/v0.5.0/subveil_0.5.0_linux_arm64.tar.gz"
+      sha256 "77ffe72c5c476224e794e97e591bf93ed257d57a232b38e5e19616fbec549729"
       define_method(:install) do
         bin.install "subveil"
       end
